@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+.trae/
+
+# Project Data & Logs
+logs/
+data/
+gas_meter_dataset/
+runs/
+
+# Large Model Files (建议大文件通过网盘或USB传输，不要直接传Git)
+*.pt
+*.onnx
+models/*.pt
+!models/.gitkeep
+
+# Excel exports
+*.xlsx
